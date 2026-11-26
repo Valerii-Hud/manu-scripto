@@ -2,15 +2,19 @@
 .post {
   display: flex;
   flex-direction: column;
+  border: 1px solid black;
+  padding: 2rem 1rem;
+  box-shadow: 0.5rem 0.5rem 2rem rgba(0, 0, 1, 0.26);
+  border-radius: 1rem;
   &__header {
     display: flex;
     justify-content: space-between;
     align-items: center;
     &__right {
       display: flex;
-      gap: 2rem;
+      gap: 1rem;
       align-items: center;
-      line-height: 2rem;
+      line-height: 1.2rem;
     }
     &__info {
       display: flex;
@@ -27,7 +31,11 @@
 
       align-items: center;
     }
-
+    &__follow {
+      border-radius: 1rem;
+      padding: 0.5rem 1rem;
+      border: 1px solid black;
+    }
     &__dot {
       height: 0.5rem;
       width: 0.5rem;
