@@ -1,0 +1,30 @@
+@use '../../app' as *;
+.desktop-nav-bar {
+  padding: 2rem 1rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100vh;
+  &__logo {
+    height: 3rem;
+    width: 3rem;
+  }
+  &__icons {
+    display: flex;
+    flex-direction: column;
+  }
+  &__icon {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: $text_xxl;
+  }
+  &__profile-image {
+    height: 2rem;
+    width: 2rem;
+    img {
+      border: 2px solid $secondary_color;
+      border-radius: 100%;
+    }
+  }
+}

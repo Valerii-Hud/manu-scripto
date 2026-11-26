@@ -4,6 +4,7 @@ export const Posts = () => {
   return (
     <main className="posts">
       <Post />
+      <Post />
     </main>
   );
 };

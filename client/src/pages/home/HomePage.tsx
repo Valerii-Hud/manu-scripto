@@ -1,10 +1,12 @@
+import DesktopNavBar from '../../components/nav-bars/DesktopNavBar';
 import { Posts } from '../../components/posts/Posts';
 import './_home-page.scss';
 
 const HomePage = () => {
   return (
     <div className="home">
-      <aside>menu</aside>
+      <DesktopNavBar />
+
       <div className="container">
         <Posts />
       </div>
