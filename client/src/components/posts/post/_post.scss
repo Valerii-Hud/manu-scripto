@@ -4,9 +4,14 @@
   flex-direction: column;
   &__header {
     display: flex;
-    gap: 2rem;
+    justify-content: space-between;
     align-items: center;
-    line-height: 2rem;
+    &__right {
+      display: flex;
+      gap: 2rem;
+      align-items: center;
+      line-height: 2rem;
+    }
     &__info {
       display: flex;
       align-items: center;
