@@ -19,31 +19,31 @@ const DesktopNavBar = () => {
           <div>
             <LuHouse />
           </div>
-          <div>Home Page</div>
+          <div className="desktop-nav-bar__hover">Home Page</div>
         </div>
         <div className="desktop-nav-bar__icon">
           <div>
             <LuSearch />
           </div>
-          <div>Search</div>
+          <div className="desktop-nav-bar__hover">Search</div>
         </div>
         <div className="desktop-nav-bar__icon">
           <div>
             <LuHeart />
           </div>
-          <div>Notifications</div>
+          <div className="desktop-nav-bar__hover">Notifications</div>
         </div>
         <div className="desktop-nav-bar__icon">
           <div>
             <LuPlus />
           </div>
-          <div>Create</div>
+          <div className="desktop-nav-bar__hover">Create</div>
         </div>
         <div className="desktop-nav-bar__icon">
           <div className="desktop-nav-bar__profile-image">
             <img src="https://img.magnific.com/free-photo/closeup-shot-beautiful-ginger-domestic-kitten-sitting-white-surface_181624-35913.jpg?semt=ais_hybrid&w=740&q=80" />
           </div>
-          <div>Profile</div>
+          <div className="desktop-nav-bar__hover">Profile</div>
         </div>
       </div>
       <div className="desktop-nav-bar__more">
@@ -51,7 +51,7 @@ const DesktopNavBar = () => {
           <div>
             <LuAlignJustify />
           </div>
-          <div>More</div>
+          <div className="desktop-nav-bar__hover">More</div>
         </div>
       </div>
     </aside>
