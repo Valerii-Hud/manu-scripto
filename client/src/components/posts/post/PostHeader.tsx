@@ -15,12 +15,11 @@ const PostHeader = () => {
           <div className="post__header__info">
             <div className="post__header__username">
               <div>obiektive_eye</div>
-              <LuBadgeCheck />
+              <LuBadgeCheck className="post__header__badge" />
             </div>
             <div className="post__header__dot" />
             <div className="post__header__date">1 week ago</div>
           </div>
-          <div className="post__header__data">London</div>
         </div>
       </div>
       <div className="post__header__left">

@@ -1,5 +1,7 @@
 @use '../../app' as *;
 .desktop-nav-bar {
+  position: sticky;
+  top: 0;
   padding: 2rem 1rem;
   display: flex;
   flex-direction: column;

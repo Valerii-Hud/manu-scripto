@@ -1,5 +1,11 @@
 import '../post/_post.scss';
-import { LuHeart, LuMessageCircle, LuRepeat, LuBookmark } from 'react-icons/lu';
+import {
+  LuHeart,
+  LuMessageCircle,
+  LuRepeat,
+  LuBookmark,
+  LuBadgeCheck,
+} from 'react-icons/lu';
 
 const PostFooter = () => {
   return (
@@ -30,6 +36,13 @@ const PostFooter = () => {
             <LuBookmark />
           </div>
         </div>
+      </div>
+      <div className="post__footer__description">
+        <span>
+          obiektive_eye <LuBadgeCheck className="post__footer__badge" />
+        </span>
+        Lorem ipsum dolor sit, amet consectetur adipisicing Lorem ipsum dolor
+        sit amet.
       </div>
     </div>
   );

@@ -2,10 +2,7 @@
 .post {
   display: flex;
   flex-direction: column;
-  border: 1px solid black;
-  padding: 2rem 1rem;
-  box-shadow: 0.5rem 0.5rem 2rem rgba(0, 0, 1, 0.26);
-  border-radius: 1rem;
+  margin-top: 2rem;
   &__header {
     display: flex;
     justify-content: space-between;
@@ -20,21 +17,19 @@
       display: flex;
       align-items: center;
       font-size: $text_md;
-      gap: 1.5rem;
-    }
-    &__data {
-      font-size: $text_xs;
+      gap: 0.5rem;
     }
     &__username {
       display: flex;
       gap: 0.5rem;
-
+      font-size: $text_sm;
       align-items: center;
     }
     &__follow {
       border-radius: 1rem;
-      padding: 0.5rem 1rem;
+      padding: 0.5rem 0.8rem;
       border: 1px solid black;
+      font-size: $text_sm;
       transition:
         background-color 0.3s ease,
         color 0.3s ease;
@@ -44,8 +39,8 @@
       }
     }
     &__dot {
-      height: 0.5rem;
-      width: 0.5rem;
+      height: 0.2rem;
+      width: 0.2rem;
       border-radius: 100%;
       background-color: #4d4d4d;
     }
@@ -53,9 +48,12 @@
       font-size: $text_xs;
       color: #4d4d4d;
     }
+    &__badge {
+      color: $verified_color;
+    }
     &__image {
-      width: 4rem;
-      height: 4rem;
+      width: 2rem;
+      height: 2rem;
       border-radius: 100%;
     }
   }
@@ -88,6 +86,17 @@
           transform: scale(1.02);
         }
       }
+    }
+    &__description {
+      font-size: $text_sm;
+      max-width: 50ch;
+      span {
+        margin-right: 0.5rem;
+      }
+    }
+    &__badge {
+      color: $verified_color;
+      transform: translateY(15%);
     }
   }
 }
