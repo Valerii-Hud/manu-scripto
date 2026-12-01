@@ -1,0 +1,41 @@
+@use './../../_app.scss' as *;
+
+.profile {
+  display: flex;
+  justify-content: center;
+  margin-top: 3rem;
+  &__header {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+  }
+  &__img {
+    height: 10rem;
+    width: 10rem;
+    img {
+      border-radius: 100%;
+    }
+  }
+  &__fullname {
+    font-size: $text_xxl;
+    font-weight: 500;
+  }
+  &__username {
+    font-size: $text_sm;
+  }
+  &__stats {
+    margin-top: 1rem;
+    display: flex;
+    gap: 1rem;
+    font-size: $text_sm;
+    div > span {
+      font-weight: 500;
+      font-size: $text_md;
+    }
+  }
+  &__bio {
+    margin-top: 1rem;
+    max-width: 40ch;
+    font-size: $text_sm;
+  }
+}
