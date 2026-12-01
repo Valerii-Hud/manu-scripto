@@ -1,5 +1,6 @@
 import DesktopNavBar from '../../components/nav-bars/DesktopNavBar';
 import { Posts } from '../../components/posts/Posts';
+import SuggestedUsers from '../../components/suggested-users/SuggestedUsers';
 import './_home-page.scss';
 
 const HomePage = () => {
@@ -10,7 +11,7 @@ const HomePage = () => {
       <div className="container">
         <Posts />
       </div>
-      <div className="home_accs">accounts</div>
+      <SuggestedUsers />
     </div>
   );
 };

@@ -1,0 +1,49 @@
+@use './../../app' as *;
+.suggested-users {
+  margin-top: 5rem;
+  max-width: 20rem;
+  position: relative;
+  &__top {
+    display: flex;
+    justify-content: space-between;
+    &__all {
+      &:hover {
+        text-decoration: underline;
+      }
+    }
+  }
+  &__user {
+    display: flex;
+    margin-top: 1rem;
+    align-items: center;
+    gap: 1rem;
+    &__info {
+      display: flex;
+      flex-direction: column;
+    }
+    &__suggested {
+      font-size: $text_xs;
+    }
+    &__img {
+      width: 3rem;
+      height: 3rem;
+      border-radius: 100%;
+    }
+
+    &__follow {
+      position: absolute;
+      right: 0;
+      color: $follow_color;
+      font-size: $text_sm;
+      &:hover {
+        color: $follow_color_hover;
+        cursor: pointer;
+      }
+    }
+  }
+  &__footer {
+    margin-top: 1rem;
+    text-align: center;
+    font-size: $text_sm;
+  }
+}
