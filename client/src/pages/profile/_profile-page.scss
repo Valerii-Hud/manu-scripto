@@ -1,11 +1,18 @@
 @use './../../_app.scss' as *;
 
 .profile {
-  display: flex;
-  justify-content: center;
-  margin-top: 3rem;
+  display: grid;
+  grid-template-columns: 0.2fr 1fr 0.2fr;
+  align-items: center;
+  &__user {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
   &__header {
     display: flex;
+    justify-content: center;
+    margin-top: 3rem;
     align-items: center;
     gap: 2rem;
   }
@@ -37,5 +44,57 @@
     margin-top: 1rem;
     max-width: 40ch;
     font-size: $text_sm;
+  }
+  &__follow {
+    background-color: $follow_color;
+    color: $primary_color;
+    padding: 0.5rem 1rem;
+    border-radius: 1rem;
+    transition: background-color 0.3s ease;
+    cursor: pointer;
+    &:hover {
+      background-color: $follow_color_hover;
+    }
+  }
+  &__posts {
+    margin-top: 3rem;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1px;
+  }
+  &__post {
+    position: relative;
+    img {
+      display: block;
+      height: 20rem;
+      width: 15rem;
+      object-fit: cover;
+    }
+    &:hover {
+      img {
+        filter: grayscale(100%);
+      }
+      .profile__post__stats {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        height: 100%;
+        width: 100%;
+        gap: 1rem;
+      }
+    }
+    &__stats {
+      display: none;
+      top: 0;
+      position: absolute;
+      justify-content: center;
+      align-items: center;
+    }
+    &__likes,
+    &__comments {
+      display: flex;
+      align-items: center;
+      gap: 0.2rem;
+    }
   }
 }
